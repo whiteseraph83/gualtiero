@@ -18,11 +18,89 @@
 @media(max-width:860px){.sim-body{grid-template-columns:1fr}.sim-fighter{padding:7px}.sim-fighter-head{font-size:12px;line-height:1.2}.sim-fighter-head span{font-size:10px}.sim-fighter-foot{font-size:9px;line-height:1.3}.sim-metrics{gap:3px;margin:5px 0}.sim-metrics>div{padding:4px 3px}.sim-metrics span{font-size:9px;line-height:1.15}.sim-metrics strong{font-size:20px;gap:1px}.sim-metrics small,.sim-metrics strong small{font-size:9px}.sim-pips{gap:2px}.sim-pips i{width:9px;height:8px}.sim-legend{gap:5px;font-size:9px}.sim-settings{grid-template-columns:1fr 1fr}.sim-settings label:last-child{grid-column:1/-1}.sim-log{max-height:300px}.sim-controls .sim-btn{flex:1;min-width:110px}.sim-hud{padding-bottom:5px}.sim-phase{min-height:0}}
 @media print{.sim-hud{position:static}.sim-btn,.sim-rule{display:none}.sim-log{max-height:none;overflow:visible}}
 
+/* La scheda stampabile usa le stesse sezioni e le stesse spiegazioni dell'app. */
+.print-reading,.print-toolbar,.print-label{display:none}
+.nav .print-link{display:block;text-decoration:none;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:9px 13px;color:var(--gold);font-size:13px;font-weight:650;white-space:nowrap}
+.nav .print-link:hover{border-color:var(--gold)}
+</style>
+<style id="printRules" media="print">
+@page{size:A4 portrait;margin:11mm 10mm}
+:root{color-scheme:light;--bg:#fff;--panel:#fff;--panel2:#f1f3f4;--line:#b7bec2;--text:#20252a;--muted:#46515a;--gold:#60451d;--green:#145b39;--red:#a12727;font:9.5pt/1.32 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{background:#fff;color:var(--text)}
+.header{position:static;background:#fff;box-shadow:none;border-bottom:2px solid #62533d}
+.head-inner{max-width:none;padding:0 0 3mm;gap:3mm}
+.crest{width:11mm;height:12mm;background:#fff;color:var(--gold);border:1px solid var(--gold);font-size:19pt}
+h1{font-size:22pt}.sub{font-size:9pt}.print-label{display:block;color:var(--muted);font-size:8pt;margin:1mm 0 0}
+.nav,.menu-toggle,.mobile-section,.popover,.screen-reader,.reset,.stepper button,.hint,.info,.inv-state input,#simulator{display:none!important}
+.shell{max-width:none;padding:3mm 0 0;margin:0}
+.layout{display:block!important}
+.section{display:block!important;grid-column:auto!important;margin:0 0 3mm;break-inside:auto;page-break-inside:auto}
+.section#simulator{display:none!important}
+.section-title{margin:0 0 1.5mm;break-after:avoid;page-break-after:avoid;border-bottom:1px solid var(--line);padding-bottom:1mm}
+h2{font-size:13pt}h3{font-size:10pt}.small-title{font-size:10pt;break-after:avoid}
+.card,.stat,.action,.control,.budget>div{border:1px solid var(--line);border-radius:2mm;background:#fff;box-shadow:none;padding:2mm;min-width:0}
+.card{break-inside:auto;page-break-inside:auto}.stat,.action,.control,.detail,.row,.manual-row,.inv-item,.notice{break-inside:avoid;page-break-inside:avoid}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6mm}
+.stat{display:block}.stat .label{display:block;font-size:8pt;font-weight:700}
+.stat .number,.inv-budget .stat .number{display:block;font-size:15pt;line-height:1.15;margin:1mm 0}
+.stat .note,.source,.foot,.rank-tag,.inv-state,.inv-unit{font-size:7.7pt}
+.print-reading{display:inline;color:var(--text);font:inherit;white-space:normal}
+.print-reading.bonus .print-value{color:var(--green)}.print-reading.malus .print-value{color:var(--red)}
+.print-value{font-weight:750}
+.print-explain{display:block;font-size:8pt;font-weight:400;line-height:1.32;color:var(--muted);white-space:pre-line;overflow-wrap:anywhere;margin:0.6mm 0 0;letter-spacing:normal}
+.equipment{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.7mm;align-items:start}
+.equipment .card{padding:0;overflow:visible;break-inside:avoid;page-break-inside:avoid}
+.card-head{padding:2mm;gap:1mm;break-after:avoid}
+.eyebrow,.tag,.cost{font-size:8pt}.tag,.tag.off{color:var(--text);background:#fff;border-color:var(--line)}
+.equipment .detail-grid{display:block;padding:0 2mm}
+.detail,.row{display:block;min-height:0;padding:1.1mm 0;border-bottom:1px solid #dfe3e5;font-size:8.5pt}
+.detail>span:first-child,.row>span:first-child{display:inline;color:var(--muted);font-size:8.5pt;margin-right:1.4mm}
+.detail .value,.row>strong{display:inline;font-size:9pt;white-space:normal}
+.base{font-size:8pt}.card-foot{display:block;padding:1.5mm 2mm;font-size:8pt}.card-foot .source{display:block;text-align:right;margin-top:1mm}
+.inv-budget{grid-template-columns:repeat(5,minmax(0,1fr));gap:1.5mm}.inv-budget .stat:last-child{grid-column:auto}
+.inv-grid{display:block;columns:2;column-gap:2mm}.inv-card{padding:0;overflow:visible;margin:0 0 2mm}
+.inv-card h3{padding:1.5mm 2mm;font-size:9pt;background:#f1f3f4;break-after:avoid;page-break-after:avoid}
+.inv-item{padding:1.5mm 2mm;gap:0.6mm 1mm;border-bottom:1px solid #dfe3e5;align-items:start}
+.inv-name,.inv-amount,.inv-total{font-size:8.5pt}.inv-state{display:block}.inv-total{background:#fff;padding:1.5mm 2mm;break-before:avoid}
+.inv-note{margin:1.5mm 0}
+.fd-card{display:block}.fd-card>div,.fd-card>p{margin:0 0 2mm!important}
+.fd-alloc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5mm}.stepper{display:block;text-align:center}.control label{font-size:8pt}.control output{font-size:11pt}
+.die,.die.used{background:#fff;color:var(--text);height:7mm;min-width:9mm;font-size:8pt;border-radius:1.5mm}
+.power{padding-top:2mm;color:var(--text);font-size:9pt}
+#powers,#talents{display:block;columns:2;column-gap:3mm}
+#powers>.small-title,#powers>p{column-span:all}
+.manual-row{display:block;border:1px solid var(--line);border-radius:1.5mm;padding:2mm;margin:0 0 1.5mm;min-height:0}
+.manual-row:last-child{border-bottom:1px solid var(--line)}
+.manual-row .print-value{font-size:10pt}.manual-row .rank-tag{display:block;margin-top:1mm}
+.actions,.section#caratteristiche .inner-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2mm}
+.action{padding:2mm}.action h3{font-size:10pt}.action p{font-size:8.5pt;margin:1mm 0}
+.formula{font-size:13pt}.notice{font-size:8.5pt;background:#fff;color:var(--text);padding:1.8mm 2mm;margin:1.5mm 0 0;border:1px solid var(--line);border-left:2px solid var(--gold)}
+#other .compact-list{display:block;columns:2;column-gap:3mm}
+.foot{border-top:1px solid var(--line);padding-top:1.5mm;margin:1mm 0}
+@media print{.print-toolbar{display:none!important}}
+@media screen{
+ body.print-mode{background:#e8ebee;padding:5mm 0}
+ .print-mode .header,.print-mode .shell{max-width:210mm;margin:0 auto;background:#fff;padding:5mm 10mm}
+ .print-mode .header{border-bottom:1px solid var(--line)}
+ .print-mode .print-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:2mm;max-width:210mm;margin:0 auto 2mm;padding:2mm 0;color:#20252a}
+ .print-toolbar button,.print-toolbar a{border:1px solid #8a9399;border-radius:2mm;padding:2mm 3mm;background:#fff;color:#20252a;text-decoration:none;font:600 10pt/1.3 system-ui;cursor:pointer}
+ .print-toolbar button{background:#60451d;border-color:#60451d;color:#fff}
+ .print-toolbar span{font-size:8.5pt;margin-left:auto}
+}
+@media screen and (max-width:650px){
+ body.print-mode{padding:0}
+ .print-mode .header,.print-mode .shell{padding:3mm}
+ .print-mode .print-toolbar{padding:3mm;margin:0}
+ .stats,.inv-budget{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .equipment{grid-template-columns:1fr}
+ #powers,#talents,.inv-grid,#other .compact-list{columns:1}
+}
 </style>
 </head>
 <body>
+<div class="print-toolbar"><button type="button" id="printNow">Stampa / salva PDF</button><a href="index.html">Torna alla scheda</a><span>Formato A4 · tutti i dettagli visibili</span></div>
 <header class="header"><div class="head-inner">
-<div class="crest" aria-hidden="true">✠</div><div class="identity"><h1>Gualtiero Grandescudo</h1><p class="sub">Templare · Rango III · Maestà 2 · Sins of Alchemy</p></div>
+<div class="crest" aria-hidden="true">✠</div><div class="identity"><h1>Gualtiero Grandescudo</h1><p class="sub">Templare · Rango III · Maestà 2 · Sins of Alchemy</p><p class="print-label">Scheda di riferimento · Equipaggiamento, combattimento e regole</p></div>
 <button class="menu-toggle" id="menuToggle" aria-label="Apri menu sezioni" aria-expanded="false" aria-controls="nav">☰</button>
 <nav id="nav" class="nav" aria-label="Sezioni della scheda"></nav>
 </div></header>
@@ -49,12 +127,26 @@ const $=id=>document.getElementById(id);
 const sections=[['panoramica','Parametri'],['equipaggiamento','Equipaggiamento'],['inventario','Inventario'],['divino','Poteri e Favore Divino'],['combattimento','Combattimento'],['simulator','Simulazione'],['caratteristiche','Caratteristiche'],['doti','Doti'],['altro','Resistenze']];
 const defaultFD={armor:1,shield:1,weapon:0};
 let fd={...defaultFD};
+// La modalità stampa conserva l'assetto selezionato e usa le stesse funzioni di rendering.
+const printParams=new URLSearchParams(location.search);
+const printMode=printParams.has('stampa');
+if(printMode){
+ const candidate=Object.fromEntries(Object.keys(defaultFD).map(k=>[k,printParams.has(k)?Number(printParams.get(k)):defaultFD[k]]));
+ if(Object.values(candidate).every(n=>Number.isInteger(n)&&n>=0&&n<=2)&&Object.values(candidate).reduce((a,b)=>a+b,0)<=5)fd=candidate;
+ document.body.classList.add('print-mode');
+ $('printRules').media='all';
+ $('printNow').addEventListener('click',()=>window.print());
+}
+function updatePrintLink(){
+ const link=$('printLink');
+ if(link)link.href='?'+new URLSearchParams({stampa:'1',...fd});
+}
 const manualPowers=[["Favore Divino", "Sentiero comune", 24, "Attraverso la preghiera la Progenie ottiene una Scorta di Favore Divino come fonte dei propri Poteri, pari a 3 + Maestà. Le preghiere vengono fatte in un momento prestabilito della giornata; la Progenie può anche richiedere un aiuto ulteriore alla divinità attraverso una prova di Fede (SPT), GC: 1+, per ottenere +Impatto/2 alla Scorta di Favore Divino, ottenendo però Scorta Maledetta (1) . La Progenie può inoltre Impegnare 1 dado Favore Divino per ignorare 1 scatto di penalità dovuto all’Armatura o allo Scudo o ad un’Arma, massimo 1 dado per categoria di equipaggiamento."], ["Acciaio Benedetto", "Rango I", 24, "armi, armature e scudi benedetti nel tempio per cui sono stati Impegnati dei dadi Favore Divino, in mano al Templare sono considerati [Sacri]. Le armi [Sacre] possono incanalare l’energia divina e ottenere +1 a Durezza e +1 a Impatto dell’Arma. Le armature e gli scudi Sacri conferiscono al Templare Difesa 1 [Corrotto, Magia]. Con Rg 3, il Templare può Impegnare +1 dado Favore Divino x categoria di equipaggiamento e aumentare i benefici del Sentiero Comune e di Acciaio Benedetto. Al Rg 5, +1 dado ulteriore."], ["Prima Pietra", "Rango II", 24, "[Sacro] Rituale Lungo, Impegno 2, Costi: x2 Raro. Il Templare porta sempre con sé un frammento di pietra del suo tempio, essa può essere posata e può conferire benefici entro Area Ampia:\n• L’Area ha Interdizione 3+Maestà contro [Corrotti, Dannati e Demoni].\n• +3+Maestà alla Scorta di Favore Divino\n• +1 alle Resistenze agli Alleati\n• Sinergia: il Templare può posare la Pietra del Tempio con un Rituale Breve."], ["Colonna del Tempio", "Rango III", 24, "[Sacro] Scotto 2 e 2pt Inz. Fintanto che porta con sé la Pietra del Tempio, il Templare può usare dadi Favore Divino entro Portata Vicina, per abbattere su un bersaglio una colonna di energia sacra che infligge GS x2 danni [Sacri] che ignorano l’Armatura. Se la Pietra del Tempio è posata Colonna del Tempio può essere usata per curare con GSx2 pt Cura e eliminare uno Status Moderato."], ["Sacro Mandato", "Rango III", 24, "quando impiega le sue forze per portare avanti la sua sacra missione il Templare compie gesta miracolose. Sostituendo i dadi di FSC con quelli di Favore Divino in una prova di Forza (FSC), l’Impatto diventa Potenza e il suo corpo assume Durezza Impatto/2 per 1 Turno."]];
 const manualTalents=[["Amicizia con Ducato di Pendice", "Grado 3", 80, "Amicizie\nCosto: 1pt x grado (massimo 4)\n\nHai legami stretti con persone che ti debbono qualcosa, oppure che ti amano e questo è un bene, certamente potranno esserti d’aiuto nei momenti di bisogno. La Dote: Amicizie è legato ad un ambito, che non si discosti troppo dal proprio Status Sociale (Alta Società, Clero, Criminalità, Esercito, Fratellanza, Giustizia, Politica, Università, ecc.). Il grado rappresenta l’Impatto (Evento) dell’amicizia, tale Impatto (Evento) può diminuire all’aumentare della forbice di Status Sociale, in ragione di -1 Impatto (evento) ogni 2 di differenza di Status Sociale. Gli amici possono fornirti gratuitamente informazioni, farti favori o trattarti con un occhio di riguardo; tuttavia bada che non sono tuoi servitori, richieste che esulino dal loro ruolo, che vadano contro i loro interessi o contro la loro morale potranno portare alla rottura del rapporto.\nLa Dote può essere acquisita più volte per ambiti diversi."], ["Prestigio", "Grado 2", 80, "Costo: 2pt x grado (massimo 4)\nRequisiti: Status Sociale almeno 1 x grado\n\nLa tua gilda ha un’ottima considerazione di te, questo è un grande vantaggio. Rivesti una funzione, un ruolo o una posizione di rilievo all’interno di un gruppo o ambito organizzato (Armata, Banda Criminale, Congregazione, Gilda, Maestranza, Ordine Cavalleresco, Ordine Religioso, Università, ecc.). Il grado di Prestigio indica l’Impatto (Evento) che hai nell’ambito o gruppo scelto. Se hai 2 gradi in un’Armata fa di te un ufficiale riconosciuto che può dare ordini a un manipolo di uomini d’arme. Se hai 4 gradi nella Gilda di maniscalchi di Borgofiume, con ogni probabilità ne sei a capo e ne guidi il destino. Condotte che violino le regole che fondano l’ambito scelto possono portare a declassamento o addirittura alla cacciata, il che porterebbe a sprecare i pt investiti."], ["Strani Sentori", "", 80, "Costo: 3\nRequisiti: SPT 2+\n\nQuel fischio dentro le orecchie, la sensazione di umido dietro la nuca, la tachicardia improvvisa, son tutti segni che non dovresti ignorare. Quando un entità o evento soprannaturale con Impatto (Evento) 2+ si manifesta entro Area Ampia (12m), provi una sensazione strana o di fastidio. Inoltre hai Vantaggio (+1) alle prove per riconoscere e individuare entità o eventi soprannaturali."], ["Leggere e Scrivere", "", 78, "Costo: 2pt x grado (massimo 2)\n\nNon sottovalutare il potere delle lettere a volte sono più taglienti di una spada, altre volte sono proprio quelle che la muovono.\n• grado 1: sai leggere e scrivere nelle Lingue che possiedi al grado 2+. Se alla Creazione possiedi almeno 3 gradi nelle Abilità di Sapienza, ottieni automaticamente il grdo 1 di questa Dote (in questo caso non conta ai fini di considerare il massimo n° di Doti).\n• grado 2: leggi in metà del tempo e hai un particolare dono per la scrittura, i tuoi scritti vantano un linguaggio raffinato ed efficiace e ottengono +1 a Impatto (Evento)."], ["Organizzato", "", 79, "Costo: 3pt\n\nPer ogni problema ti sei preparata una soluzione adeguata, non lasci mai spazio all’improvvisazione, siamo sicuri che sia sempre un bene? Ogni volta che ottieni un Vantaggio per via di un’Azione di Supporto, i dadi del Vantaggio diventano dadi Favoriti."], ["Piè Veloce", "Grado 1", 79, "Costo: 3pt x grado (massimo 2)\nRequisiti: MBL 2+\n\nPasso lungo e rapido, quando ti metti in marcia non c’è distanza che temi.\n• grado 1: percorri più strada quando sei in Marcia (vedi par. II.a)\n    • Marcia Breve: 280m/min anziché 240m/min\n    • Marcia Lunga: 8km/h anziché 6km/h\n    • Marcia Giornaliera: 40km/g anziché 36km/g\n• grado 2: riduci di ESP/2 l’Impatto accumulato di Status Fatica per le prove di Scatto, Corsa e Marcia Forzata."], ["Rispettato", "", 76, "Costo: 2pt\nRequisiti: Status Sociale 4-\n\nQualcosa della tua personalità o qualcosa che hai fatto ti conferisce un’aura di deferenza. Hai +1 allo Status Sociale."]];
 const maesta=2,rank=3,fdTotal=3+maesta,sb=6+2*maesta,baseInz=6+maesta,baseVlc=12;
 const fmt=n=>n>0?'+'+n:String(n).replace('-','−');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function info(value,title,reason,kind=''){return '<button type="button" class="info '+kind+'" data-title="'+esc(title)+'" data-reason="'+esc(reason)+'" aria-label="'+esc(title+': '+value+'. Mostra spiegazione')+'" aria-haspopup="dialog" aria-expanded="false">'+esc(value)+'</button>'}
+function info(value,title,reason,kind=''){return '<button type="button" class="info '+kind+'" data-title="'+esc(title)+'" data-reason="'+esc(reason)+'" aria-label="'+esc(title+': '+value+'. Mostra spiegazione')+'" aria-haspopup="dialog" aria-expanded="false">'+esc(value)+'</button><span class="print-reading '+kind+'"><span class="print-value">'+esc(value)+'</span><span class="print-explain">'+esc(reason)+'</span></span>'}
 function manualRows(entries){return entries.map(([name,grade,page,quote])=>'<div class="manual-row">'+info(name,name+(grade?' · '+grade:''),quote+'\n\nFonte: Manuale SoA – Ultimate, p. '+page+'.')+(grade?'<span class="rank-tag">'+esc(grade)+'</span>':'')+'</div>').join('')}
 function detail(label,value){return '<div class="detail"><span>'+esc(label)+'</span><strong class="value">'+value+'</strong></div>'}
 function row(label,value){return '<div class="row"><span>'+esc(label)+'</span><strong>'+value+'</strong></div>'}
@@ -65,6 +157,7 @@ function changeValue(base,actual,label,why){if(base===actual)return info(fmt(act
 function positiveValue(base,bonus,label,reason){return esc(base)+(bonus?' '+info('+'+bonus,label,reason,'bonus'):'')}
 function render(){
 const c=calc();
+updatePrintLink();
 $('stats').innerHTML=[
 stat('Iniziativa',c.inz,'6 + Maestà 2 = 8. Piastre '+fmt(-c.ai)+'; Trigone '+fmt(-c.si)+'. Totale '+c.inz+'.\nFavore Divino elimina 1 punto INZ per scatto. Manuale pp. 24, 83, 106; Master.','8 base · '+(c.ai+c.si)+' malus'),
 stat('Velocità',c.vlc+' m','12 m base − '+c.av+' m Piastre − '+c.sv+' m Trigone = '+c.vlc+' m per turno. Ogni scatto elimina 2 m di penalità. Piè Veloce I riguarda la marcia, non la VLC in battaglia. Manuale pp. 24, 82, 106; Master.','movimento gratuito / turno'),
@@ -119,7 +212,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button[data-reas
 $('closePop').addEventListener('click',()=>closePopover(true));document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(anchor)closePopover(true);else if($('nav').classList.contains('open')){closeMenu();$('menuToggle').focus()}}});
 window.addEventListener('resize',positionPopover);window.addEventListener('scroll',()=>{if(anchor)closePopover()},{passive:true});
 $('resetFD').addEventListener('click',()=>{closePopover();fd={...defaultFD};render();$('live').textContent='Assetto iniziale ripristinato.'});
-$('nav').innerHTML=sections.map(([id,label],i)=>'<button data-section="'+id+'" '+(i===0?'aria-current="true"':'')+'>'+label+'</button>').join('');
+$('nav').innerHTML=sections.map(([id,label],i)=>'<button data-section="'+id+'" '+(i===0?'aria-current="true"':'')+'>'+label+'</button>').join('')+'<a id="printLink" class="print-link" href="?stampa=1">Stampa A4</a>';
 const mobile=matchMedia('(max-width:860px)');let current='panoramica';
 function closeMenu(){$('nav').classList.remove('open');$('menuToggle').setAttribute('aria-expanded','false');$('menuToggle').setAttribute('aria-label','Apri menu sezioni')}
 function selectSection(id,move=true){current=id;closePopover();if(id==='simulator'&&!duel)simRender();for(const [key] of sections)$(key).classList.toggle('active',key===id);document.querySelectorAll('[data-section]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.section===id)));$('currentSection').textContent=sections.find(s=>s[0]===id)[1];closeMenu();if(move){if(mobile.matches)window.scrollTo(0,0);else $(id).scrollIntoView({block:'start',behavior:'smooth'})}}
@@ -283,7 +376,7 @@ $('simulator').addEventListener('click',e=>{
  simRender()
 });
 if(typeof ResizeObserver!=='undefined'){const simHeader=document.querySelector('.header');if(simHeader)new ResizeObserver(()=>document.documentElement.style.setProperty('--sim-top',simHeader.offsetHeight+4+'px')).observe(simHeader)}
-simRender();
+if(!printMode)simRender();
 
 </script>
 </body>
