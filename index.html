@@ -14,6 +14,10 @@
 @media(max-width:860px){.head-inner{padding:10px 12px;gap:10px}.shell{padding:12px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:100%;left:0;right:0;background:#181e22;padding:10px 12px;border-bottom:1px solid var(--line);box-shadow:0 12px 20px #0006;grid-template-columns:repeat(2,minmax(0,1fr))}.nav.open{display:grid}.nav button{min-height:44px;text-align:left}.layout{display:block}.section{scroll-margin-top:80px}.section:not(.active){display:none}.mobile-section{display:block;color:var(--gold);font-size:11px;font-weight:700;margin:0 0 9px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.equipment{grid-template-columns:1fr;gap:9px}.equipment .detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-title{margin-bottom:9px}.stat{padding:11px}.stat .number{font-size:27px}.info{min-height:32px}.crest{width:37px;height:42px;font-size:23px}.hint{max-width:155px;text-align:right}.foot{margin-top:12px}.section.half{grid-column:auto}.actions{gap:7px}}
 @media(max-width:350px){.inner-pair,.actions{grid-template-columns:1fr}.fd-alloc{grid-template-columns:1fr}.control{display:flex;align-items:center;justify-content:space-between}.control label{margin:0}.stepper{gap:10px}.equipment .detail-grid{grid-template-columns:1fr}}
 @media print{ :root{color-scheme:light;--bg:#fff;--panel:#fff;--panel2:#fff;--line:#ccc;--text:#111;--muted:#444;--gold:#624a20;--green:#146a3b;--red:#9f2828}.header{position:static;background:#fff;box-shadow:none}.nav,.menu-toggle,.popover,.stepper button,.reset,.mobile-section{display:none!important}.section{display:block!important;grid-column:span 12!important;break-inside:avoid}.layout{display:block}.section{margin-bottom:10px}.stats{grid-template-columns:repeat(6,1fr)}.equipment{grid-template-columns:repeat(3,1fr)}.action,.control,.notice,.die,.die.used,.tag,.tag.off{background:#fff;color:#111}.card,.stat{break-inside:avoid}.info:after{display:none}.shell{padding:0}.card-head{padding:8px}.detail-grid{padding:0 8px}}
+.section#simulator{grid-column:1/-1;order:8}.sim-hud{position:sticky;top:var(--sim-top,83px);z-index:4;background:var(--bg);padding:3px 0 7px}.sim-round{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);gap:8px;margin-bottom:5px}.sim-round strong{color:var(--gold);font-size:14px}.sim-fighters{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sim-fighter{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:9px}.sim-fighter.is-acting{border-color:var(--gold)}.sim-fighter-head{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap;font-size:14px}.sim-fighter-head span,.sim-fighter-foot{color:var(--muted);font-size:11px}.sim-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:6px 0}.sim-metrics>div{background:#181e22;border-radius:6px;padding:6px;min-width:0}.sim-metrics span,.sim-metrics small{font-size:10px;color:var(--muted);display:block}.sim-metrics strong{font-size:25px;line-height:1.15;display:flex;align-items:baseline;color:var(--gold);gap:3px;font-variant-numeric:tabular-nums}.sim-metrics strong small{display:inline;font-size:11px}.sim-metrics .sim-negative{color:var(--red)}.sim-pips{display:flex;gap:3px;flex-wrap:wrap;margin:5px 0}.sim-pips i{display:block;width:13px;height:11px;border-radius:3px;background:#647079}.sim-pips .free{background:#77bc94}.sim-pips .broken{background:#c96c67}.sim-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:10px;color:var(--muted);margin:4px 2px 0}.sim-legend span:nth-child(1){color:#9fdfb9}.sim-legend span:nth-child(3){color:#f0a29b}.sim-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:10px;align-items:start}.sim-phase{min-height:145px}.sim-kicker{color:var(--gold);font-size:12px;font-weight:700;margin-bottom:5px}.sim-phase h3{font-size:17px;margin:4px 0}.sim-phase p{margin:6px 0;color:var(--muted);font-size:13px}.sim-controls{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.sim-btn{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:10px 13px;font-size:13px;font-weight:700;min-height:42px}.sim-btn.primary{background:#e9c585;color:#211c15;border-color:#e9c585}.sim-btn:hover{filter:brightness(1.13)}.sim-select{width:100%;border:1px solid var(--line);border-radius:7px;background:#181e22;padding:9px;margin:4px 0;min-height:42px}.sim-label,.sim-settings label{display:block;font-size:12px;color:var(--muted)}.sim-settings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:9px 0}.sim-settings small{display:block;font-size:10px}.sim-dice{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}.sim-die{border:1px solid var(--line);min-width:55px;display:grid;place-items:center;gap:2px;border-radius:10px;padding:6px;background:#30383e}.sim-die strong{font-size:22px;line-height:1}.sim-die span{font-size:10px;color:var(--muted)}.sim-die.success{background:#214437;border-color:#599c78;color:var(--green)}.sim-die.critical{background:#43351e;border-color:var(--gold);color:var(--gold)}.sim-phase .sim-formula{background:#181e22;border:1px solid var(--line);border-radius:7px;padding:8px;color:var(--text);font-size:14px}.sim-formula strong{color:var(--gold)}.sim-log-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}.sim-log{max-height:490px;overflow:auto;overscroll-behavior:contain}.sim-log-item{display:flex;gap:8px;padding:7px 0;border-bottom:1px solid #ffffff0f}.sim-log-item>span{font-size:10px;color:var(--muted);min-width:24px}.sim-log-item strong{font-size:12px}.sim-log-item p{font-size:11px;margin:3px 0;color:var(--muted)}.sim-log-item.attack strong{color:var(--gold)}.sim-log-item.defense strong{color:var(--green)}.sim-log-item.damage strong,.sim-log-item.warning strong{color:var(--red)}.sim-rule{margin-top:10px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:9px 12px;color:var(--muted);font-size:12px}.sim-rule summary{cursor:pointer;color:var(--gold);font-weight:700}.sim-result-cols{display:grid;grid-template-columns:1fr 1fr;gap:7px}.sim-result-cols>div{background:#181e22;border-radius:8px;padding:8px}.sim-result-cols p{margin:2px 0}.sim-result-cols strong{font-size:12px}
+@media(max-width:860px){.sim-body{grid-template-columns:1fr}.sim-fighter{padding:7px}.sim-fighter-head{font-size:12px;line-height:1.2}.sim-fighter-head span{font-size:10px}.sim-fighter-foot{font-size:9px;line-height:1.3}.sim-metrics{gap:3px;margin:5px 0}.sim-metrics>div{padding:4px 3px}.sim-metrics span{font-size:9px;line-height:1.15}.sim-metrics strong{font-size:20px;gap:1px}.sim-metrics small,.sim-metrics strong small{font-size:9px}.sim-pips{gap:2px}.sim-pips i{width:9px;height:8px}.sim-legend{gap:5px;font-size:9px}.sim-settings{grid-template-columns:1fr 1fr}.sim-settings label:last-child{grid-column:1/-1}.sim-log{max-height:300px}.sim-controls .sim-btn{flex:1;min-width:110px}.sim-hud{padding-bottom:5px}.sim-phase{min-height:0}}
+@media print{.sim-hud{position:static}.sim-btn,.sim-rule{display:none}.sim-log{max-height:none;overflow:visible}}
+
 </style>
 </head>
 <body>
@@ -30,6 +34,7 @@
 <section class="section" id="inventario"><div class="section-title"><h2>Inventario</h2><span class="hint">Tocca un oggetto per dettagli e fonte</span></div><div class="inv-budget" id="invBudget"></div><p class="source inv-note">I tre pezzi principali sono già confermati. Gli altri acquisti sono proposte: spunta quando li acquisti. Il saldo previsto esclude gli articoli da quotare. Le spunte si conservano su questo dispositivo.</p><div class="inv-grid" id="invGrid"></div></section>
 <section class="section half" id="divino"><div class="section-title"><h2>Poteri e Favore Divino</h2><button class="reset" id="resetFD">Ripristina assetto</button></div><div class="card fd-card"><div id="fdSummary"></div><div class="dice" id="fdDice" aria-label="Dadi Favore Divino"></div><div class="fd-alloc" id="alloc"></div><p class="source" style="margin:0">Simulazione dell'impegno nei pezzi benedetti al tempio. Massimo 2 dadi per categoria al Rango III.</p><div class="power" id="powers"></div></div></section>
 <section class="section half" id="combattimento"><div class="section-title"><h2>Combattimento</h2><span class="hint">Manuale pp. 89–96</span></div><div class="card" id="combat"></div></section>
+<section class="section" id="simulator"><div class="section-title"><h2>Simulazione combattimento 1 vs 1</h2><button class="reset" data-sim="reset">Reset</button></div><div id="simHud" class="sim-hud" hidden></div><div class="sim-body"><div class="card sim-phase" id="simPhase" aria-live="polite"></div><div class="card"><div class="sim-log-header"><h3>Registro combattimento</h3><span class="source" id="simLogCount">0 eventi</span></div><div class="sim-log" id="simLog"></div></div></div><details class="sim-rule"><summary>Regole e assunzioni della simulazione</summary><p>Manuale pp. 83–84, 89–90, 94–96. Attacco e parata: d12, 8+ = 1 GS, 12 naturale = 2 GS; +Rango modificatori ripartiti automaticamente; massimo 4 d12, gli eventuali extra diventano Impatto. Senza GS l’abilità è dimezzata (arrotondamento per difetto); se attacco, colpo di striscio. Le Piastre ignorano lo striscio. L’attacco consuma INZ alla fine, la parata consuma SB ma non INZ. Parità: 1d12 + INT (p. 94; p. 83 cita invece MBL). Al nuovo turno INZ base + SB non usati − eventuale debito INZ; oltre 12 modello 1 SB per punto eccedente. I dadi spaccati persistono. Termina azioni è una convenzione per chiudere il proprio momento conservando le reazioni finché INZ non è negativa.</p><p>Il Trigone ha +2 dadi Extra Parata: con la modalità prudente, i dadi scelti sono tutti pagati dalla SB (nessun +2 gratuito); l’alternativa concede +2 alla prova. PS personali: 3 + Robustezza/2, in assenza del valore si propone 0. INT è configurabile. Il mercenario è un avversario di esempio, non una scheda ufficiale. Si simulano attacco normale, parata, attesa, ferite e cambi turno. Gli Status critici sono segnalati ma le loro resistenze e penalità, Ardore (dadi Salute non definiti nel testo), poteri attivi/pozioni, Schivata, attacchi speciali ed effetti Infingarda non sono automatizzati. Non si può spendere SB oltre il disponibile (Fatica/Stress da sforzo esclusi). Il duello di allenamento termina quando si esauriscono PS e SB o con un colpo residuo di 8+. Nessuna modifica effettiva all’inventario o alla scheda.</p></details></section>
 <section class="section half" id="caratteristiche"><div class="section-title"><h2>Caratteristiche</h2></div><div class="inner-pair"><div class="card"><h3 class="small-title">Risorse</h3><div id="resources" class="compact-list"></div><h3 class="small-title" style="margin-top:8px">Abilità</h3><div id="skills" class="compact-list"></div></div><div class="card"><h3 class="small-title">Marcia</h3><div id="travel" class="compact-list"></div></div></div></section>
 <section class="section half" id="doti"><div class="section-title"><h2>Doti</h2><span class="hint">Tocca il nome per il testo originale</span></div><div class="card"><div id="talents" class="compact-list"></div><p class="source" style="margin:8px 0 0">Esperto (Parata con scudo): non acquisita.</p></div></section>
 <section class="section half" id="altro"><div class="section-title"><h2>Resistenze</h2></div><div class="card" id="other"></div></section>
@@ -41,7 +46,7 @@
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
-const sections=[['panoramica','Parametri'],['equipaggiamento','Equipaggiamento'],['inventario','Inventario'],['divino','Poteri e Favore Divino'],['combattimento','Combattimento'],['caratteristiche','Caratteristiche'],['doti','Doti'],['altro','Resistenze']];
+const sections=[['panoramica','Parametri'],['equipaggiamento','Equipaggiamento'],['inventario','Inventario'],['divino','Poteri e Favore Divino'],['combattimento','Combattimento'],['simulator','Simulazione'],['caratteristiche','Caratteristiche'],['doti','Doti'],['altro','Resistenze']];
 const defaultFD={armor:1,shield:1,weapon:0};
 let fd={...defaultFD};
 const manualPowers=[["Favore Divino", "Sentiero comune", 24, "Attraverso la preghiera la Progenie ottiene una Scorta di Favore Divino come fonte dei propri Poteri, pari a 3 + Maestà. Le preghiere vengono fatte in un momento prestabilito della giornata; la Progenie può anche richiedere un aiuto ulteriore alla divinità attraverso una prova di Fede (SPT), GC: 1+, per ottenere +Impatto/2 alla Scorta di Favore Divino, ottenendo però Scorta Maledetta (1) . La Progenie può inoltre Impegnare 1 dado Favore Divino per ignorare 1 scatto di penalità dovuto all’Armatura o allo Scudo o ad un’Arma, massimo 1 dado per categoria di equipaggiamento."], ["Acciaio Benedetto", "Rango I", 24, "armi, armature e scudi benedetti nel tempio per cui sono stati Impegnati dei dadi Favore Divino, in mano al Templare sono considerati [Sacri]. Le armi [Sacre] possono incanalare l’energia divina e ottenere +1 a Durezza e +1 a Impatto dell’Arma. Le armature e gli scudi Sacri conferiscono al Templare Difesa 1 [Corrotto, Magia]. Con Rg 3, il Templare può Impegnare +1 dado Favore Divino x categoria di equipaggiamento e aumentare i benefici del Sentiero Comune e di Acciaio Benedetto. Al Rg 5, +1 dado ulteriore."], ["Prima Pietra", "Rango II", 24, "[Sacro] Rituale Lungo, Impegno 2, Costi: x2 Raro. Il Templare porta sempre con sé un frammento di pietra del suo tempio, essa può essere posata e può conferire benefici entro Area Ampia:\n• L’Area ha Interdizione 3+Maestà contro [Corrotti, Dannati e Demoni].\n• +3+Maestà alla Scorta di Favore Divino\n• +1 alle Resistenze agli Alleati\n• Sinergia: il Templare può posare la Pietra del Tempio con un Rituale Breve."], ["Colonna del Tempio", "Rango III", 24, "[Sacro] Scotto 2 e 2pt Inz. Fintanto che porta con sé la Pietra del Tempio, il Templare può usare dadi Favore Divino entro Portata Vicina, per abbattere su un bersaglio una colonna di energia sacra che infligge GS x2 danni [Sacri] che ignorano l’Armatura. Se la Pietra del Tempio è posata Colonna del Tempio può essere usata per curare con GSx2 pt Cura e eliminare uno Status Moderato."], ["Sacro Mandato", "Rango III", 24, "quando impiega le sue forze per portare avanti la sua sacra missione il Templare compie gesta miracolose. Sostituendo i dadi di FSC con quelli di Favore Divino in una prova di Forza (FSC), l’Impatto diventa Potenza e il suo corpo assume Durezza Impatto/2 per 1 Turno."]];
@@ -117,11 +122,169 @@ $('resetFD').addEventListener('click',()=>{closePopover();fd={...defaultFD};rend
 $('nav').innerHTML=sections.map(([id,label],i)=>'<button data-section="'+id+'" '+(i===0?'aria-current="true"':'')+'>'+label+'</button>').join('');
 const mobile=matchMedia('(max-width:860px)');let current='panoramica';
 function closeMenu(){$('nav').classList.remove('open');$('menuToggle').setAttribute('aria-expanded','false');$('menuToggle').setAttribute('aria-label','Apri menu sezioni')}
-function selectSection(id,move=true){current=id;closePopover();for(const [key] of sections)$(key).classList.toggle('active',key===id);document.querySelectorAll('[data-section]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.section===id)));$('currentSection').textContent=sections.find(s=>s[0]===id)[1];closeMenu();if(move){if(mobile.matches)window.scrollTo(0,0);else $(id).scrollIntoView({block:'start',behavior:'smooth'})}}
+function selectSection(id,move=true){current=id;closePopover();if(id==='simulator'&&!duel)simRender();for(const [key] of sections)$(key).classList.toggle('active',key===id);document.querySelectorAll('[data-section]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.section===id)));$('currentSection').textContent=sections.find(s=>s[0]===id)[1];closeMenu();if(move){if(mobile.matches)window.scrollTo(0,0);else $(id).scrollIntoView({block:'start',behavior:'smooth'})}}
 $('menuToggle').addEventListener('click',()=>{const open=$('nav').classList.toggle('open');$('menuToggle').setAttribute('aria-expanded',String(open));$('menuToggle').setAttribute('aria-label',open?'Chiudi menu sezioni':'Apri menu sezioni')});
 $('nav').addEventListener('click',e=>{const b=e.target.closest('[data-section]');if(b){selectSection(b.dataset.section);if(mobile.matches)$('menuToggle').focus()}});
 mobile.addEventListener('change',()=>{closeMenu();selectSection(current,false)});
 render();
+// Simulazione didattica 1 contro 1, separata dalla scheda e dall'inventario.
+const simEnemy={name:'Sergente mercenario',short:'Mercenario',rank:2,maesta:1,cmb:3,mischia:3,parata:3,int:2,rob:2,armor:2,weapon:'Mazza d\u2019arme',impact:2,cost:2,baseInz:6,baseSB:8,maxPS:3,fortified:false};
+let duel=null;
+let simSetup={rob:0,int:2,shieldMode:'conservative'};
+const simD12=()=>1+Math.floor(Math.random()*12);
+const simClamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+function simRoll(n,mods,skill){
+ const raw=Array.from({length:Math.min(4,n)},simD12),add=raw.map(()=>0);
+ let left=mods;
+ raw.map((v,i)=>({v,i})).filter(x=>x.v<8).sort((a,b)=>b.v-a.v).forEach(({v,i})=>{if(8-v<=left){add[i]=8-v;left-=add[i]}});
+ const gs=raw.reduce((sum,v,i)=>sum+(v===12?2:v+add[i]>=8?1:0),0),critical=raw.length>0&&raw.every(v=>v===1),extra=Math.max(0,n-4),skillUsed=critical?0:gs?skill:Math.floor(skill/2);
+ return {raw,add,gs,extra,skillUsed,skill,critical,impact:critical?0:gs+skillUsed+extra,used:mods-left};
+}
+function simFighter(data){return {...data,inz:data.baseInz,ps:data.maxPS,available:data.baseSB,broken:0,turnMax:data.baseSB,passed:false,damageTotal:0}}
+function simLog(title,detail='',type=''){duel.log.push({round:duel.round,title,detail,type});if(duel.log.length>350)duel.log.shift()}
+function simName(k){return duel[k].short}
+function simStart(){
+ const c=calc(); const p=simFighter({name:'Gualtiero Grandescudo',short:'Gualtiero',rank:3,maesta:2,cmb:4,mischia:4,parata:5,int:simSetup.int,rob:simSetup.rob,armor:4,weapon:'Mazzafrusto',impact:c.impact,cost:3,baseInz:c.inz,baseSB:10,maxPS:3+Math.floor(simSetup.rob/2),fortified:true});
+ duel={round:1,p,e:simFighter(simEnemy),phase:'order',actor:null,attack:null,log:[],shieldMode:simSetup.shieldMode,fdFree:c.free,winner:null,steps:0};
+ simLog('Inizio scontro','Entrambi consapevoli, in mischia, Stazza uguale. Assetto divino copiato dalla scheda: INZ '+p.baseInz+', Impatto arma '+p.impact+'.');
+ simRender();
+}
+function simEligible(f){return !f.passed&&f.inz>=0}
+function simAvailable(f){return Math.max(0,Math.min(f.available,f.cmb))}
+function simSpend(f,n){if(n<0||n>f.available)throw new Error('Dadi insufficienti');f.available-=n}
+function simOrder(){
+ const p=duel.p,e=duel.e;
+ if(!simEligible(p)&&!simEligible(e)){duel.phase='round';return}
+ let k;
+ if(!simEligible(p))k='e';else if(!simEligible(e))k='p';else if(p.inz!==e.inz)k=p.inz>e.inz?'p':'e';
+ else{let x,y,tries=0;do{x=simD12()+p.int;y=simD12()+e.int;tries++}while(x===y&&tries<100);k=x>=y?'p':'e';simLog('Parità di iniziativa',p.short+': '+(x-p.int)+' + '+p.int+' INT = '+x+'; '+e.short+': '+(y-e.int)+' + '+e.int+' INT = '+y+'. Vince '+simName(k)+'. (p. 94)')}
+ duel.actor=k;duel.attack=null;duel.phase=k==='p'?'playerChoice':'enemyChoice';simLog('Momento di '+simName(k),'INZ '+duel[k].inz+' · '+duel[k].available+' dadi disponibili.');
+}
+function simWait(k){const f=duel[k],before=f.inz;f.inz-=2;simLog(simName(k)+' attende','INZ '+before+' − 2 = '+f.inz+'. Nessun dado consumato.');duel.phase='order';duel.actor=null}
+function simPass(k){duel[k].passed=true;simLog(simName(k)+' termina le azioni','Conserva i dadi rimanenti per le reazioni e il bonus di iniziativa del prossimo turno.');duel.phase='order';duel.actor=null}
+function simEnemyChoose(){
+ let e=duel.e;
+ if(!simAvailable(e)){simWait('e');return}
+ if(e.available<=2&&duel.p.inz>=0&&Math.random()<0.25){simWait('e');return}
+ const max=simAvailable(e),n=max===1?1:Math.min(max,2+Math.floor(Math.random()*2));
+ simPrepareAttack('e',n);
+}
+function simPrepareAttack(k,n){
+ const f=duel[k];n=Number(n);if(!Number.isInteger(n)||n<1||n>simAvailable(f))return;
+ duel.attack={from:k,to:k==='p'?'e':'p',n,cost:f.cost,roll:null,parry:null,parrySpend:0,defense:0,armorReduction:0,damage:0};
+ duel.phase='attack';simLog(simName(k)+' prepara l’attacco',f.weapon+' · '+n+' dadi scelti · costo '+f.cost+' INZ al termine.');
+}
+function simDoAttack(){
+ const a=duel.attack,f=duel[a.from];simSpend(f,a.n);a.roll=simRoll(a.n,f.rank,f.mischia);
+ a.graze=!a.roll.critical&&(a.roll.gs===0||a.roll.impact===1);
+ a.raw=a.roll.critical?0:a.roll.impact+f.impact;
+ a.total=a.graze?Math.floor(a.raw/2):a.raw;
+ simLog('Tiro di attacco: '+simName(a.from),simRollText(a.roll)+(a.roll.critical?'; attacco annullato':' ; '+a.roll.impact+' Impatto attacco + '+f.impact+' arma = '+a.raw)+(a.graze?' → '+a.total+' (striscio)':'')+'. SB −'+a.n+'.','attack');
+ duel.phase='reaction';
+}
+function simParryPool(k,spend){const f=duel[k];if(k==='p'&&duel.shieldMode==='free')return spend+2;return spend}
+function simMayReact(k){const f=duel[k];return f.inz>=0&&simAvailable(f)>0&&duel.attack.total>0}
+function simResolveParry(n){
+ const a=duel.attack,k=a.to,f=duel[k];n=Number(n);
+ if(!Number.isInteger(n)||n<0||n>simAvailable(f)||n>0&&!simMayReact(k))return;
+ if(n){simSpend(f,n);a.parrySpend=n;a.parry=simRoll(simParryPool(k,n),f.rank,f.parata);a.defense=a.parry.impact;simLog('Parata: '+simName(k),simRollText(a.parry)+' → '+a.defense+' Impatto parata. SB −'+n+'; INZ invariata.','defense')}
+ else{simLog('Nessuna parata: '+simName(k),f.inz<0?'INZ negativa: reazione non consentita.':a.total===0?'Attacco fallito, nessuna parata necessaria.':'Dadi conservati o non disponibili.')}
+ a.afterParry=Math.max(0,a.total-a.defense);duel.phase='armor';
+}
+function simEnemyParry(){
+ const a=duel.attack,f=duel.e;
+ if(!simMayReact('e')||a.total<=f.armor){simResolveParry(0);return}
+ const max=simAvailable(f);let n=Math.min(max,a.total>=7?3:2);if(n>1&&Math.random()<.25)n--;
+ simResolveParry(n)
+}
+function simArmor(){
+ const a=duel.attack,f=duel[a.to];
+ a.armorReduction=a.graze&&f.fortified?a.afterParry:Math.min(f.armor,a.afterParry);
+ a.damage=Math.max(0,a.afterParry-a.armorReduction);
+ simLog('Armatura: '+simName(a.to),a.total+' attacco − '+a.defense+' parata = '+a.afterParry+'; − '+a.armorReduction+(a.graze&&f.fortified?' (Fortificata: ignora striscio)':' armatura')+' = '+a.damage+' danni.','defense');
+ duel.phase='damage'
+}
+function simApplyDamage(){
+ const a=duel.attack,f=duel[a.to],d=a.damage;
+ a.hpLoss=Math.min(f.ps,d);f.ps-=a.hpLoss;
+ const remain=d-a.hpLoss;
+ a.broken=Math.min(remain,Math.max(0,f.turnMax-f.broken));
+ // I dadi spaccati possono essere già stati usati. Si spaccano prima quelli usati,
+ // come nell'esempio p. 96; poi si riducono i disponibili al nuovo massimo.
+ f.broken+=a.broken;f.available=Math.min(f.available,Math.max(0,f.turnMax-f.broken));f.damageTotal+=d;
+ a.excess=remain-a.broken;
+ simLog('Danni a '+simName(a.to),d+' danni; '+a.hpLoss+' PS persi, '+a.broken+' dadi spaccati'+(a.excess?', '+a.excess+' danni oltre la scorta':'')+'. PS '+f.ps+'/'+f.maxPS+'.','damage');
+ if(d>=4)simLog('Colpo critico',d>=8?'Impatto 8+: possibile Strazio/Morte (p. 95); l’esercitazione si arresta per sicurezza didattica.':d>=6?'Impatto 6+: possibile Strazio e danno permanente (p. 95). Status non automatizzato.':'Impatto 4+: Ferimento (p. 95–96). Prove e penalità di Status non automatizzate.','warning');
+ if(d>=8||(f.ps===0&&f.turnMax-f.broken<=0)||a.excess>0){duel.winner=a.from;duel.phase='initiative';return}
+ duel.phase='initiative';
+}
+function simUpdateInitiative(){
+ const a=duel.attack,f=duel[a.from],before=f.inz;f.inz-=a.cost;
+ simLog('Aggiornamento iniziativa',simName(a.from)+': '+before+' − '+a.cost+' = '+f.inz+'. '+simName(a.to)+' resta a '+duel[a.to].inz+'.');
+ if(duel.winner){duel.phase='finished';simLog('Duello concluso',simName(duel.winner)+' vince l’esercitazione.')}else{duel.phase='order';duel.actor=null}
+}
+function simNewRound(){
+ const parts=[];
+ for(const k of ['p','e']){
+  const f=duel[k],unused=f.available,negative=Math.min(0,f.inz),raw=f.baseInz+unused+negative,overflow=Math.max(0,raw-12);
+  f.inz=Math.min(12,raw);f.turnMax=f.baseSB+overflow;f.available=Math.max(0,f.turnMax-f.broken);f.passed=false;
+  parts.push(f.short+': INZ '+f.baseInz+' + '+unused+' inutilizzati '+(negative?'− '+Math.abs(negative):'+ 0')+' = '+raw+(overflow?' → 12 (+'+overflow+' SB)':'')+'; SB '+f.available+' ('+f.broken+' spaccati).');
+ }
+ duel.round++;duel.phase='order';duel.actor=null;duel.attack=null;simLog('Nuovo turno '+duel.round,parts.join(' '));
+}
+function simRollText(r){return r.raw.map((v,i)=>v+(r.add[i]?'→'+(v+r.add[i]):'')).join(', ')+' · modificatori '+r.used+' · '+r.gs+' GS + '+r.skillUsed+' abilità'+(r.extra?' + '+r.extra+' extra':'')+(r.critical?' · fallimento critico':'')+' = '+r.impact}
+function simDieList(r){return '<div class="sim-dice">'+r.raw.map((v,i)=>'<div class="sim-die '+(v===12?'critical':v+r.add[i]>=8?'success':'fail')+'"><strong>'+v+(r.add[i]?'→'+(v+r.add[i]):'')+'</strong><span>'+(v===12?'2 GS':v+r.add[i]>=8?'1 GS':'0 GS')+(r.add[i]?' · +'+r.add[i]:'')+'</span></div>').join('')+'</div><p class="sim-formula">'+r.gs+' GS + '+r.skillUsed+' abilità'+(r.extra?' + '+r.extra+' extra':'')+' = <strong>'+r.impact+'</strong> Impatto'+(r.critical?' · fallimento critico':r.gs===0?' · abilità dimezzata':'')+'</p>'}
+function simButton(label,action,style=''){return '<button type="button" class="sim-btn '+style+'" data-sim="'+action+'">'+esc(label)+'</button>'}
+function simCountSelect(max,def=4){return '<label class="sim-label" for="simDiceSelect">Dadi dalla tua Scorta di Battaglia</label><select id="simDiceSelect" class="sim-select">'+Array.from({length:max},(_,i)=>'<option value="'+(i+1)+'" '+(i+1===Math.min(max,def)?'selected':'')+'>'+(i+1)+' d12</option>').join('')+'</select>'}
+function simActorCard(f,k){
+ const intact=Math.max(0,f.turnMax-f.broken),used=Math.max(0,intact-f.available);
+ return '<article class="sim-fighter '+(duel.actor===k?'is-acting':'')+'"><div class="sim-fighter-head"><strong>'+esc(f.short)+'</strong><span>Rg '+f.rank+' · '+esc(f.weapon)+'</span></div><div class="sim-metrics"><div><span>Iniziativa</span><strong class="'+(f.inz<0?'sim-negative':'')+'">'+f.inz+'</strong><small>Base '+f.baseInz+'</small></div><div><span>SB disponibili</span><strong>'+f.available+'<small> / '+intact+'</small></strong><small>'+f.broken+' spaccati</small></div><div><span>Salute</span><strong>'+f.ps+'<small> / '+f.maxPS+'</small></strong><small>Armatura '+f.armor+'</small></div></div><div class="sim-pips" aria-label="'+f.available+' disponibili, '+used+' usati, '+f.broken+' spaccati">'+Array.from({length:f.turnMax},(_,i)=>'<i class="'+(i<f.available?'free':i<intact?'used':'broken')+'"></i>').join('')+'</div><div class="sim-fighter-foot">CMB '+f.cmb+' · Mischia '+f.mischia+' · Parata '+f.parata+' · Impatto arma '+f.impact+' · Costo '+f.cost+' INZ'+(f.passed?' · Azioni terminate':'')+'</div></article>'
+}
+const simPhaseName={order:'Ordine di iniziativa',playerChoice:'Il tuo momento',enemyChoice:'Momento avversario',attack:'Tiro di attacco',reaction:'Reazione',armor:'Armatura',damage:'Danno',initiative:'Aggiornamento iniziativa',round:'Fine turno',finished:'Scontro terminato'};
+function simHud(){
+ $('simHud').hidden=!duel;if(!duel)return;
+ $('simHud').innerHTML='<div class="sim-round"><strong>Turno '+duel.round+'</strong><span>'+esc(simPhaseName[duel.phase])+'</span></div><div class="sim-fighters">'+simActorCard(duel.p,'p')+simActorCard(duel.e,'e')+'</div><div class="sim-legend"><span>■ Disponibili</span><span>■ Usati</span><span>■ Spaccati</span><span>FD liberi: '+duel.fdFree+'</span></div>'
+}
+function simRender(){
+ simHud();
+ const phase=$('simPhase'),history=$('simLog');
+ if(!duel){
+  phase.innerHTML='<div class="sim-kicker">Preparazione</div><h3>Gualtiero contro un sergente mercenario</h3><p>Duello in mischia, senza sorpresa. L’avversario usa una mazza d’arme e una brigantina. Rango II · CMB 3 · Mischia 3 · Parata 3 · INZ 6 · SB 8 · PS 3 · Armatura 2.</p><div class="sim-settings"><label>Robustezza (tu)<select id="simRob" class="sim-select">'+Array.from({length:6},(_,i)=>'<option value="'+i+'" '+(i===simSetup.rob?'selected':'')+'>'+i+'</option>').join('')+'</select><small>Non comunicata: 0 come ipotesi.</small></label><label>Intuito (tu)<select id="simInt" class="sim-select">'+Array.from({length:6},(_,i)=>'<option value="'+i+'" '+(i===simSetup.int?'selected':'')+'>'+i+'</option>').join('')+'</select><small>Spareggio INZ: 1d12 + INT.</small></label><label>Trigone<select id="simShield" class="sim-select"><option value="conservative" '+(simSetup.shieldMode==='conservative'?'selected':'')+'>Dadi scalati dalla SB</option><option value="free" '+(simSetup.shieldMode==='free'?'selected':'')+'>+2 dadi gratuiti a parata</option></select><small>Usa l’interpretazione del Master.</small></label></div><p class="sim-formula">Il tuo assetto: <strong>INZ '+calc().inz+' · SB 10 · Armatura 4 · Impatto '+calc().impact+'</strong></p><div class="sim-controls">'+simButton('Inizia il duello','start','primary')+'</div>';
+  history.innerHTML='<p class="source">Qui compariranno tiri, calcoli e variazioni di iniziativa.</p>';return
+ }
+ const a=duel.attack,p=duel.p,e=duel.e;
+ let html='<div class="sim-kicker">'+esc(simPhaseName[duel.phase])+'</div>';
+ if(duel.phase==='order'){html+='<h3>Chi agisce adesso?</h3><p>Agisce chi ha il gradino INZ più alto tra i contendenti attivi. In parità si tirano 1d12 + INT.</p><div class="sim-controls">'+simButton('Determina il prossimo momento','next','primary')+'</div>'}
+ else if(duel.phase==='playerChoice'){const max=simAvailable(p);html+='<h3>È il tuo momento</h3><p>Scegli un’azione. Attacco normale con Mazzafrusto: <strong>'+p.cost+' INZ</strong>. Conserva dadi per la parata.</p>'+(max?simCountSelect(max)+ '<p class="source">CMB '+p.cmb+' limita i dadi di attacco; hai '+p.available+' disponibili.</p>':'<p class="notice">Non hai dadi disponibili: attendi o termina le azioni.</p>')+'<div class="sim-controls">'+(max?simButton('Prepara attacco','playerAttack','primary'):'')+simButton('Attendi (−2 INZ)','wait')+simButton('Termina azioni','pass')+'</div>'}
+ else if(duel.phase==='enemyChoice'){html+='<h3>Il mercenario decide</h3><p>L’avversario sceglie in modo casuale tra un attacco con 1–3 dadi e l’attesa quando ha poche risorse.</p><div class="sim-controls">'+simButton('Simula azione avversaria','enemyChoose','primary')+'</div>'}
+ else if(duel.phase==='attack'){html+='<h3>'+esc(simName(a.from))+' attacca con '+esc(duel[a.from].weapon)+'</h3><p>'+a.n+' d12 dalla SB, +'+duel[a.from].rank+' modificatori da distribuire, Mischia '+duel[a.from].mischia+'.</p><div class="sim-controls">'+simButton('Tira '+a.n+' d12','attackRoll','primary')+'</div>'}
+ else if(duel.phase==='reaction'){html+='<h3>Attacco di '+esc(simName(a.from))+'</h3>'+simDieList(a.roll)+'<p class="sim-formula">'+(a.roll.critical?'Fallimento critico: attacco annullato (0 Impatto).':a.roll.impact+' attacco + '+duel[a.from].impact+' arma = '+a.raw+(a.graze?' → <strong>'+a.total+'</strong> (striscio)':''))+'</p>';
+  if(a.to==='p'){const max=simAvailable(p);html+='<h3>La tua reazione</h3>'+(simMayReact('p')?simCountSelect(max,Math.min(4,max))+'<p class="source">Parata '+p.parata+' · 0 INZ · '+(duel.shieldMode==='free'?'+2 dadi extra del Trigone (gratuiti, modalità alternativa).':'I dadi scelti vengono scalati dalla SB; modalità prudente.')+'</p><div class="sim-controls">'+simButton('Tira la parata','playerParry','primary')+simButton('Non parare','skipParry')+'</div>':'<p>Non puoi o non occorre parare.</p><div class="sim-controls">'+simButton('Prosegui senza parata','skipParry','primary')+'</div>')}
+  else{html+='<h3>Reazione del mercenario</h3><p>Decide automaticamente quanti dadi dedicare alla difesa.</p><div class="sim-controls">'+simButton('Simula reazione avversaria','enemyParry','primary')+'</div>'}
+ }
+ else if(duel.phase==='armor'){html+='<h3>Risoluzione della parata</h3>'+(a.parry?simDieList(a.parry):'<p>Nessun dado di parata tirato.</p>')+'<p class="sim-formula">'+a.total+' attacco − '+a.defense+' parata = <strong>'+a.afterParry+'</strong> prima dell’armatura.</p><div class="sim-controls">'+simButton('Applica armatura ('+duel[a.to].armor+')','armor','primary')+'</div>'}
+ else if(duel.phase==='damage'){html+='<h3>Danni risultanti</h3><p class="sim-formula">'+a.afterParry+' − '+a.armorReduction+' protezione = <strong>'+a.damage+' danni</strong></p><p>'+esc(simName(a.to))+' perde prima PS, poi dadi Battaglia (Spaccati).</p><div class="sim-controls">'+simButton('Applica danni','damage','primary')+'</div>'}
+ else if(duel.phase==='initiative'){html+='<h3>Fine dell’azione</h3><p>'+esc(simName(a.to))+': persi '+a.hpLoss+' PS e '+a.broken+' dadi spaccati.</p><p class="sim-formula">'+esc(simName(a.from))+': INZ '+duel[a.from].inz+' − '+a.cost+' = <strong>'+(duel[a.from].inz-a.cost)+'</strong></p><div class="sim-controls">'+simButton('Aggiorna iniziativa','initiative','primary')+'</div>'}
+ else if(duel.phase==='round'){html+='<h3>Turno '+duel.round+' concluso</h3><p>Si recuperano i dadi usati, non quelli spaccati. I dadi non usati diventano iniziativa bonus; eventuale INZ negativa si sottrae.</p><div class="sim-result-cols">'+['p','e'].map(k=>{const f=duel[k];return '<div><strong>'+esc(f.short)+'</strong><p>INZ '+f.baseInz+' + '+f.available+' − '+Math.abs(Math.min(0,f.inz))+' = '+(f.baseInz+f.available+Math.min(0,f.inz))+'</p></div>'}).join('')+'</div><div class="sim-controls">'+simButton('Inizia turno '+(duel.round+1),'newRound','primary')+'</div>'}
+ else if(duel.phase==='finished'){html+='<h3>'+ (duel.winner==='p'?'Vittoria di Gualtiero':'Vittoria del mercenario')+'</h3><p>Scontro terminato dopo '+duel.round+' turno/i. Puoi riavviare e provare una diversa gestione dei dadi.</p><div class="sim-controls">'+simButton('Nuovo duello','reset','primary')+'</div>'}
+ phase.innerHTML=html;history.innerHTML=duel.log.slice().reverse().map(l=>'<div class="sim-log-item '+l.type+'"><span>T'+l.round+'</span><div><strong>'+esc(l.title)+'</strong><p>'+esc(l.detail)+'</p></div></div>').join('');
+ $('simLogCount').textContent=duel.log.length+' eventi';
+}
+function simReset(){duel=null;$('simLogCount').textContent='0 eventi';simRender()}
+$('simulator').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-sim]');if(!b)return;
+ const action=b.dataset.sim,selected=Number($('simDiceSelect')?.value||0);
+ if(action==='reset'){simReset();return}
+ if(action==='start'){simSetup={rob:Number($('simRob').value),int:Number($('simInt').value),shieldMode:$('simShield').value};simStart();return}
+ if(!duel)return;
+ const valid={order:['next'],playerChoice:['playerAttack','wait','pass'],enemyChoice:['enemyChoose'],attack:['attackRoll'],reaction:['playerParry','skipParry','enemyParry'],armor:['armor'],damage:['damage'],initiative:['initiative'],round:['newRound']};
+ if(!valid[duel.phase]?.includes(action))return;
+ switch(action){case 'next':simOrder();break;case 'playerAttack':simPrepareAttack('p',selected);break;case 'wait':simWait('p');break;case 'pass':simPass('p');break;case 'enemyChoose':simEnemyChoose();break;case 'attackRoll':simDoAttack();break;case 'playerParry':if(duel.attack.to==='p')simResolveParry(selected);break;case 'skipParry':if(duel.attack.to==='p')simResolveParry(0);break;case 'enemyParry':if(duel.attack.to==='e')simEnemyParry();break;case 'armor':simArmor();break;case 'damage':simApplyDamage();break;case 'initiative':simUpdateInitiative();break;case 'newRound':simNewRound();break;}
+ simRender()
+});
+if(typeof ResizeObserver!=='undefined'){const simHeader=document.querySelector('.header');if(simHeader)new ResizeObserver(()=>document.documentElement.style.setProperty('--sim-top',simHeader.offsetHeight+4+'px')).observe(simHeader)}
+simRender();
+
 </script>
 </body>
 </html>
